@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>singinLogin</title>
+    <link rel="stylesheet" href="singinLogin.css">
+    <link rel="stylesheet" href="../../fontawesome-free-6.1.1-web/css/all.min.css">
+    <link rel="stylesheet" href="respSinginLogin.css">
+</head>
+<body>
+    <header>
+    
+    <nav style="transform: translateY(0vh);">
+            <div class="logo" style="width: 200px; height: 60px;">
+                <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" alt="" style ="object-fit: cover; width: 100%; height: 100%;">
+            </div>
+            <ul class="navbar">
+                <li class="nav-item">
+
+                    <select name="" id="" class="choose">
+                        <option value="">Toutes catégories</option>
+                        <option value="">vetements</option>
+                        <option value="">Electronique</option>
+                        <option value="">Immobilier</option>
+                    </select>
+
+                </li>
+                <li class="nav-item recherche">
+                    <form action="" method="get">
+
+                        <input type="search" class="search" placeholder="rechercher un produit, une boutique">
+
+                        <button type="submit"><i class="fa fa-search"></i></button>
+
+                    </form>
+                </li>
+                <li class="nav-item"><button  class="open-aside" type="button">CONEXION</button></li>
+            </ul>
+        </nav>
+    </header>
+    <aside class="logs">
+        <button class="close-aside">Fermer</button>
+        <section class="conexion">
+            <div class="content">
+                <div class="logo">
+                    <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" style="width: 100%; height: 100%; object-fit: cover;" alt="" >
+                </div>
+                <form action="" method="post">
+
+                    <label for="email">ADDRESSE EMAIL</label><br>
+                    <input type="text"><br>
+
+                    <label for="pwd">MOT DE PASSE</label><br>
+                    <input type="password"><br>
+                    
+                    <p><a href="" class="forgetPwd">mot de passe oublier?</a></p>
+
+                    <button type="submit" class="sbmt">CONNEXION</button>
+                </form>
+                <button class="otherOption1">INSCRIPTION</button>
+            </div>
+        </section>
+
+
+
+
+
+        <section class="inscription">
+            <div class="content">
+                <div class="logo" style="width: 200px; height: 100px; padding-left: 10%;">
+                    <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" style="width: 100%; height: 100%; object-fit: cover;" alt="">
+                </div>
+                <form action="" method="post" enctype="multipart/form-data">
+
+                    <label for="sary" class="clickPdp">PHOTO DE PROFIL</label>
+                    <input type="hidden" type="file" name="sary" id="" class="pdp"><br>
+                    
+                    <label for="pseudo">Pseudo</label><br>
+                    <input type="text" name="pseudo" id="" placeholder="pseudo"><br>
+                    
+                    <label for="nom">Name</label><br>
+                    <input type="text" name="nom" id="" placeholder="nom"><br>
+
+                    <label for="email">ADDRESSE EMAIL</label><br>
+                    <input type="email" name="email" id="" placeholder="email"><br>
+
+                    <label for="pwd">MOT DE PASSE</label><br>
+                    <input type="password" name="pwd" id="" placeholder="************"><br>
+
+                    <label for="pwdConf">CONFIRMEZ LE MOT DE PASSE</label><br>
+                    <input type="password" name="pwdConf" id="" placeholder="************"><br>
+
+
+
+                    <button type="submit" class="sbmt">INSCRIPTION</button>
+
+                </form>
+                <button class="otherOption2">CONNEXION</button>
+            </div>
+        </section>
+    </aside>
+    <script src="singinLogin.js"></script>
+</body>
+</html>

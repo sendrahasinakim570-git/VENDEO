@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Line Chart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/chart.umd.js"></script>
+</head>
+<body>
+  <h1>Line Chart Example</h1>
+  <canvas id="myChart"></canvas>
+  <button onclick="location.href='index.html'">Back to Menu</button>
+
+  <script>
+    const ctx = document.getElementById('myChart');
+    new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: ['January', 'February', 'March', 'April', 'May'],
+        datasets: [{
+          label: 'Sales',
+          data: [10, 15, 12, 20, 18],
+          borderColor: 'rgba(75, 192, 192, 1)',
+          backgroundColor: 'rgba(75, 192, 192, 0.2)',
+          tension: 0.3
+        }]
+      },
+      options: { scales: { y: { beginAtZero: true } } }
+    });
+  </script>
+</body>
+</html>

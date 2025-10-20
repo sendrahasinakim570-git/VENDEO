@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENDEO(Produis)</title>
+    <link rel="stylesheet" href="../../fontawesome-free-6.1.1-web/css/all.min.css">
+    <link rel="stylesheet" href="produits.css">
+    <link rel="stylesheet" href="respProduits.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" style="width: 200px; height: 60px;">
+                <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" alt="" style ="object-fit: cover; width: 100%; height: 100%;">
+            </div>
+            <ul class="navbar">
+                <li class="nav-item">
+
+                    <select name="" id="" class="choose">
+                        <option value="">Toutes catégories</option>
+                        <option value="">🏠 Maison</option>
+                        <option value="">👕 Mode</option>
+                        <option value="">💄 Cosmétiques</option>
+                        <option value="">💻 Électronique</option>
+                        <option value="">🧸 Enfants</option>
+                        <option value="">🚗 Auto</option>
+                        <option value="">🍔 Alimentation</option>
+                        <option value="">🏋️ Sport</option>
+                        <option value="">📚 Culture</option>
+                        <option value="">🐶 Animaux</option>
+                        <option value="">🧰 Industrie</option>
+                        <option value="">💼 Services</option>
+
+                    </select>
+
+                </li>
+                <li class="nav-item recherche">
+                    <form action="" method="get">
+                        <input type="search" class="search" placeholder="   rechercher un produit, une boutique">
+                        <button type="submit"><i class="fa fa-search"></i></button>
+                    </form>
+                </li>
+                <li class="nav-item"><button  class="open-aside" type="button">CONEXION</button></li>
+            </ul>
+        </nav>
+    </header>
+    <aside class="logs">
+        <button class="close-aside">Fermer</button>
+        <section class="conexion">
+            <div class="content">
+                <div class="logo">
+
+
+                    <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" style="width: 100%; height: 100%; object-fit: cover;" alt="" >
+                </div>
+                <form action="" method="post">
+
+                    <label for="email">ADDRESSE EMAIL</label><br>
+                    <input type="text"><br>
+
+                    <label for="pwd">MOT DE PASSE</label><br>
+                    <input type="password"><br>
+                    
+                    <p><a href="" class="forgetPwd">mot de passe oublier?</a></p>
+
+                    <button type="submit" class="sbmt">CONNEXION</button>
+                </form>
+                <button class="otherOption1">INSCRIPTION</button>
+            </div>
+        </section>
+        <section class="inscription">
+            <div class="content">
+                <div class="logo" style="width: 200px; height: 100px; padding-left: 10%;">
+                    <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" style="width: 100%; height: 100%; object-fit: cover;" alt="">
+                </div>
+                <form action="" method="post" enctype="multipart/form-data">
+
+                    <label for="sary" class="clickPdp">PHOTO DE PROFIL</label>
+                    <input type="hidden" type="file" name="sary" id="" class="pdp"><br>
+                    
+                    <label for="pseudo">Pseudo</label><br>
+                    <input type="text" name="pseudo" id="" placeholder="pseudo"><br>
+                    
+                    <label for="nom">Name</label><br>
+                    <input type="text" name="nom" id="" placeholder="nom"><br>
+
+                    <label for="email">ADDRESSE EMAIL</label><br>
+                    <input type="email" name="email" id="" placeholder="email"><br>
+
+                    <label for="pwd">MOT DE PASSE</label><br>
+                    <input type="password" name="pwd" id="" placeholder="************"><br>
+
+                    <label for="pwdConf">CONFIRMEZ LE MOT DE PASSE</label><br>
+                    <input type="password" name="pwdConf" id="" placeholder="************"><br>
+
+
+
+                    <button type="submit" class="sbmt">INSCRIPTION</button>
+
+                </form>
+                <button class="otherOption2">CONNEXION</button>
+            </div>
+        </section>
+    </aside>
+
+    <main style="background: rgb(230, 230, 230)">
+        <div class="contain">
+            <div class="topImg">
+                <img src="../../image/Produits/Airjord-nike.jpg" alt="">
+            </div>
+            <div class="descTxt">
+                <div class="namePrice">
+                    <h1 class="nameProduits">Airjord-nike</h1>
+                    <div class="publishier">
+                        <div class="shop">
+                            <div class="imgPub">
+                                <img src="../../image/NikeLogo.png" alt="">
+                            </div>
+                            <h3>NIKE</h3>
+                        </div>
+                        <button onclick="location.href='../shop/shop.html'" >VISIT</button>
+                    </div>
+                    <div class="price">
+                        <h2>Price:</h2>
+                        <div class="priceUnit">
+                            <h4>$ 500</h4>
+                            <p>/unité</p>
+                        </div>
+                    </div>
+                    <div class="colorNbr">
+                        <p>Couleur disponible:</p>
+                        <select name="" id="" class="choose">
+                            <option value="">Noir</option>
+                            <option value="">Rouge</option>
+                            <option value="">Blanc</option>
+                        </select>
+                        <div class="quantity">
+                            <button type="button" onclick="changeQty(-1)">−</button>
+                            <input type="number" id="qty" value="1" min="1" max="99">
+                            <button type="button" onclick="changeQty(1)">+</button>
+                            <style>
+                                .quantity {
+                                width: 100%;
+                                height: 32px;
+                                display: flex;
+                                align-items: center;
+                                gap: 8px;
+                                margin: 4% 0;
+                                }
+
+                                .quantity button {
+                                width: 32px;
+                                height: 32px;
+                                border-radius: 8px;
+                                border: 1px solid #ccc;
+                                background: #f5f5f5;
+                                cursor: pointer;
+                                font-size: 18px;
+                                }
+
+                                .quantity input {
+                                width: 50px;
+                                text-align: center;
+                                padding: 6px;
+                                border-radius: 6px;
+                                border: 1px solid #ccc;
+                                height: 30px;
+                                }
+                            </style>
+                        </div>
+                    </div>
+                    <div class="stockDispo">
+                        <h4>En stock:</h4><h3>255</h3>
+                    </div>
+                    <button class="buy" >Acheter<i class="fa fa-shopping-cart"></i></button>
+                </div>
+                <div class="desc">
+                    <h3>description</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis esse ipsam obcaecati! Quas quae totam eos, quasi nesciunt sint unde sit pariatur soluta culpa cumque blanditiis ab exercitationem! Voluptatibus dignissimos, facere minus cum, vel omnis consequuntur illum quos blanditiis voluptas repudiandae labore, nihil quibusdam consectetur dicta veniam dolorum ducimus? Iste consequatur esse illo delectus culpa praesentium ea temporibus deserunt dicta aliquid neque consectetur nostrum, dolorem quidem ex aspernatur, a, ut autem tenetur quod quas laboriosam perferendis ipsam laborum? Beatae, aliquid.</p>
+                </div>
+            </div>
+            <div class="opinion">
+                <h2>Avis</h2>
+                <div class="opinionGbl">
+                    <div class="txtStart">
+                        <h3>Globalement:</h3>
+                    </div>
+                    <div class="starsProduit">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                </div>
+                <div class="yourOpinion">
+                    <h3 style="color: orangered;">Poster votre avis</h3>
+                    <form action="" method="post" class="formComs">
+                        <input type="number" placeholder="Note /5" class="nmbrStar">
+                        <input type="text" placeholder="commentaire" class="txtComs">
+                        <button type="submit" class="sbmtComs">Poster</button>
+                    </form>
+                </div>
+                <div class="opinionPeople">
+                    <h2>Opnion des autres persones</h2>
+                    <div class="people">
+                        <div class="acount">
+                            <div class="PDP">
+                                <img src="../../image/ChatGPT Image 12 sept. 2025, 11_50_27.png" alt="">
+                            </div>
+                            <div class="coms">
+                                <h4 class="name">@Rafotsinao69</h4>
+                                <div class="starsProduit">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <p class="avis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, saepe alias perferendis dicta quam voluptatibus fugit unde dolore quisquam distinctio, natus quasi possimus tenetur. Cumque officiis velit odio neque? Tempora.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="people">
+                        <div class="acount">
+                            <div class="PDP">
+                                <img src="../../image/ChatGPT Image 12 sept. 2025, 11_50_27.png" alt="">
+                            </div>
+                            <div class="coms">
+                                <h4 class="name">@Rafotsinao69</h4>
+                                <div class="starsProduit">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <p class="avis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, saepe alias perferendis dicta quam voluptatibus fugit unde dolore quisquam distinctio, natus quasi possimus tenetur. Cumque officiis velit odio neque? Tempora.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="people">
+                        <div class="acount">
+                            <div class="PDP">
+                                <img src="../../image/ChatGPT Image 12 sept. 2025, 11_50_27.png" alt="">
+                            </div>
+                            <div class="coms">
+                                <h4 class="name">@Rafotsinao69</h4>
+                                <div class="starsProduit">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <p class="avis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, saepe alias perferendis dicta quam voluptatibus fugit unde dolore quisquam distinctio, natus quasi possimus tenetur. Cumque officiis velit odio neque? Tempora.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="people">
+                        <div class="acount">
+                            <div class="PDP">
+                                <img src="../../image/ChatGPT Image 12 sept. 2025, 11_50_27.png" alt="">
+                            </div>
+                            <div class="coms">
+                                <h4 class="name">@Rafotsinao69</h4>
+                                <div class="starsProduit">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <p class="avis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, saepe alias perferendis dicta quam voluptatibus fugit unde dolore quisquam distinctio, natus quasi possimus tenetur. Cumque officiis velit odio neque? Tempora.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="produits.js"></script>
+</body>
+</html>

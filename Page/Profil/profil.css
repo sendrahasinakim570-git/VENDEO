@@ -1,0 +1,215 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+button{
+    cursor: pointer;
+}
+header{
+    width: 100%;
+    height: 10vh;
+    position: relative;
+}
+header nav{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2% ;
+    background: #fff;
+    position: fixed;
+    box-shadow: 0px 0px 5px #303030;
+}
+.nav-item{
+    list-style: none;
+}
+.open-aside{
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 900;
+    background: #0077ff;
+    color: #fff;
+}
+header .navbar{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.search{
+    width: 350px;
+    height: 40px;
+    border: 1px solid #adadad;
+    border-radius: 5px ;
+}
+.choose{
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid #adadad;
+
+}
+.recherche{
+    height: 40px;
+    width: 450px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-right: 20%;
+}
+.recherche button{
+    width: 70px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 900;
+    background: #0077ff;
+}
+
+
+main{
+    width: 100%;
+    height: 100vh;
+}
+.topProfil{
+    /* border:2px solid ; */
+    width: 80%;
+    height: 40vh;
+    margin: 02% 10%;
+    border-radius: 20px;
+    box-shadow: 0px 0px 4px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.pdp{
+    width: 15%;
+    height: auto;
+    aspect-ratio: 1/1;
+    border: 10px solid #0077ff;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.pdp img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.infoProfil{
+    width: 70%;
+    height: 65%;
+}
+.infoProfil h1{
+    font-family: Arial, Helvetica, serif;
+}.infoProfil h2{
+    color: #adadad;
+    font-weight: 100;
+    font-size: 15px;
+    margin-bottom: 3.5%;
+}
+.desc{
+    color: #303030;
+    font-family: Arial, Helvetica, serif;
+    font-weight: 100;
+    font-size: 12px;
+    margin-bottom: 2%;
+
+}
+.stat{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.followed{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.dateMember h3{
+    font-family: Arial, Helvetica, serif;
+    font-weight: 100;
+}
+.btnProfil{
+    margin-top: 3%;
+    width: 30%;
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.conversation{
+    background: white;
+    color: #0077ff;
+    border: 2px solid #0077ff;
+    box-shadow: 0px 0px 2px;
+}
+.btnProfil button{
+    padding: .5rem 1rem;
+    border-radius: 5px;
+    border: none;
+}
+.change{
+    background: orangered;
+    color: white;
+    font-weight: 600;
+}
+
+.action{
+    width: 80%;
+    height: 40vh;
+    margin: 0 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.contentCommande{
+    width: 60%;
+    height: 90%;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px;
+    padding: 1% 3%;
+}
+.commande{
+    width: 100%;
+    height: 80%;
+}
+.notice{
+    width: 35%;
+    height: 90%;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px;
+    padding: 1% 3%;
+}
+.notice1{
+    width: 100%;
+    height: 30%;
+    border: 2px solid #adadad;
+    margin-bottom: 2%;
+    margin-top: 2%;
+}
+.notice1 h2{
+    text-align: center;
+    color: #0077ff;
+}
+.avis{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}

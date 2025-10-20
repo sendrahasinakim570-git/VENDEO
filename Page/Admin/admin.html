@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="../../fontawesome-free-6.1.1-web/css/all.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="Respadmin.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                <i class="fa fa-bars"></i>
+                <div class="logo">
+                    <img src="../../image/ChatGPT Image 7 oct. 2025, 10_23_51.png" alt="">
+                </div>
+            </div>
+            <div class="right">
+                <p>Admin</p>
+                <div class="pdpAdmin">
+                    <img src="../../image/P2540884-Photoroom.png" alt="">
+                </div>
+            </div>
+        </nav>
+    </header>
+    <aside>
+        <ul>
+            <li><button class="off dashboardBtn">Tableau de bord</button></li>
+            <li><button class="off shopBtn">Boutiques</button></li>
+            <li><button class="off produceBtn">Produits</button></li>
+            <li><button class="off userBtn">Utilisateurs</button></li>
+            <li><button class="off cmdBtn">Commandes</button></li>
+            <li><button class="off paramBtn">Paramètres</button></li>
+        </ul>
+    </aside>
+    <section class="dashboardSec active">
+        <h1>Tableau de bord</h1>
+        <div class="graphTop">
+            <canvas id="myChart"></canvas>
+        </div>
+        <div class="numeral">
+            <div class="num1">
+                <h3>Nmbr Utilisateur</h3>
+                <h1>5025</h1>
+                <p>evolution +20%</p>
+            </div>
+            <div class="num5">
+                <h3>Nmbr visiteur</h3>
+                <h1>3228</h1>
+                <p>evolution +2%</p>
+            </div>
+            <div class="num2">
+                <h3>Nmbr de shop</h3>
+                <h1>163</h1>
+                <p>evolution +5,62%</p>
+            </div>
+            <div class="num3">
+                <h3>Nmbr de produits</h3>
+                <h1>8095</h1>
+                <p>evolution +200%</p>
+            </div>
+            <div class="num4">
+                <h3>Nmbr Commande</h3>
+                <h1>50</h1>
+                <p>evolution -20%</p>
+            </div>
+                <div class="num5">
+                <h3>Nmbr produits vendue</h3>
+                <h1>3228</h1>
+                <p>evolution +2%</p>
+            </div>
+        </div>
+    </section>
+    <section class="shopSec" >
+        <h1>Listes de tous les boutiques</h1>
+        <table >
+            <tr>
+                <th>ID</th>
+                <th>nom</th>
+                <th>catégories</th>
+                <th>Propriétaire</th>
+                <th>Id proprio</th>
+                <th>abbonnement</th>
+                <th>date d'abonnement</th>
+                <th>fin de l'abonnement</th>
+                <th>Delete shop</th>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>65</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Kim</td>
+                <td>52</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>2</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>3</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>4</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>5</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>6</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>7</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr><tr>
+                <td>8</td>
+                <td>Moto store</td>
+                <td>éléctroniques</td>
+                <td>Rafotsy</td>
+                <td>29</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Supr</button></td>
+            </tr>
+        </table>
+    </section>
+    <section class="produceSec">
+        <h1>Liste de tous les produits</h1>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>nom</th>
+                <th>catégories</th>
+                <th>Boutique</th>
+                <th>Id boutique</th>
+                <th>Note/5</th>
+                <th>stock</th>
+                <th>Delete Produce</th>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>Casque Moto Intégrale</td>
+                <td>auto</td>
+                <td>Moto Store</td>
+                <td>255</td>
+                <td>5</td>
+                <td>22</td>
+                <td><button>Supr</button></td>
+            </tr>
+        </table>
+
+    </section>
+    <section class="userSec">
+        <h1>Liste de tous les utilisateus</h1>
+        <table >
+            <tr>
+                <th>ID</th>
+                <th>nom</th>
+                <th>email</th>
+                <th>abbonnement</th>
+                <th>date d'abonnement</th>
+                <th>fin de l'abonnement</th>
+                <th>Delete user</th>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>Rafotsy Andriano</td>
+                <td>rafotsy69@gmail.com</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Delete user</button></td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Kim sendrahasina</td>
+                <td>kimSndr@gmail.com</td>
+                <td>starter</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Delete user</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Matsiro man</td>
+                <td>matsiro570@gmail.com</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Delete user</button></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Raotsy Andriano</td>
+                <td>rafotsy69@gmail.com</td>
+                <td>Prénium</td>
+                <td>04/03/2022</td>
+                <td>04/04/2022</td>
+                <td><button>Delete user</button></td>
+            </tr>
+        </table>
+    </section>
+    <section class="cmdSec">
+        <h1>liste de tous les commandes </h1>
+    </section>
+    <section class="paramSec">
+    </section>
+
+
+
+<script src="admin.js"></script>
+<script src="../../chart/js/chart.umd.js"></script>
+<script>
+  // === (Chart.js) === //
+
+  const ctx = document.getElementById('myChart');
+
+  new Chart(ctx, {
+    data: {
+      labels: ["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"],
+      datasets: [
+        {
+          type: 'line',
+          label: 'Visiteurs',
+          data: [1200, 1500, 1700, 2100, 2500, 3000, 3400, 3200, 3600, 4000, 4300, 4800],
+          borderColor: 'rgba(54, 162, 235, 1)',
+          borderWidth: 2,
+          fill: false,
+          tension: 0.3
+        },
+        {
+          type: 'line',
+          label: 'Utilisateurs',
+          data: [900, 1100, 1250, 1600, 1900, 2300, 2600, 2450, 2800, 3100, 3350, 3700],
+          borderColor: 'rgba(255, 69, 0, 1)',
+          borderWidth: 2,
+          fill: false,
+          tension: 0.3
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      interaction: { mode: 'index', intersect: false },
+      stacked: false,
+      plugins: {
+        title: {
+          display: true,
+          text: "Évolution mensuelle du site web"
+        },
+        legend: {
+          position: 'top'
+        }
+      },
+      scales: {
+        y: {
+          type: 'linear',
+          display: true,
+          position: 'left',
+          beginAtZero: true,
+          title: { display: true, text: 'Visiteurs / Utilisateurs ' }
+        }
+      }
+    }
+  });
+</script>
+</body>
+</html>

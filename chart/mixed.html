@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mixed Chart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/chart.umd.js"></script>
+</head>
+<body>
+  <h1>Mixed Chart Example</h1>
+  <canvas id="myChart"></canvas>
+  <button onclick="location.href='index.html'">Back to Menu</button>
+
+  <script>
+    const ctx = document.getElementById('myChart');
+    new Chart(ctx, {
+      data: {
+        labels: ['January', 'February', 'March', 'April', 'May'],
+        datasets: [
+          {
+            type: 'bar',
+            label: 'Bar Dataset',
+            data: [10, 20, 30, 40, 50],
+            backgroundColor: 'rgba(54, 162, 235, 0.5)',
+          },
+          {
+            type: 'line',
+            label: 'Line Dataset',
+            data: [5, 15, 25, 35, 45],
+            borderColor: 'rgba(255, 99, 132, 1)',
+            borderWidth: 2,
+            fill: false
+          }
+        ]
+      },
+      options: { responsive: true, scales: { y: { beginAtZero: true } } }
+    });
+  </script>
+</body>
+</html>

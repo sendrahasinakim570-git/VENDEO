@@ -1,0 +1,52 @@
+@media (max-width: 500px) {
+    .choose{
+        display: none;
+    }
+    .recherche{
+        display: none;
+    }
+    .logs.view{
+        width: 100%;
+        
+    }
+    .close-aside{
+        transform: translate(0);
+        padding-left: 85%;
+    }
+    .content{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    .content form{
+        width: 100%;
+    }
+    .content .logo{
+        padding-left: 0;
+        transform: translateX(-25%);
+    }
+    .otherOption1,.otherOption2{
+        margin-left: 5%;
+    }
+    .close-aside{
+        margin: 0;
+    }
+    .inscription{
+        top: 10%;
+    }
+    .sbmt{
+        margin-left: 32%;
+    }
+    .Pdp{
+        bottom: -25%;
+        width: 150px;
+    }
+    .btnProd button{
+        padding: .5rem .5rem;
+    }
+    .starsProduit2{
+        font-size: 11px;
+    }
+}

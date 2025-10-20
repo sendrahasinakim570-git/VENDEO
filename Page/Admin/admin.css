@@ -1,0 +1,263 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #f8f8f8;
+}
+button{
+    cursor: pointer;
+}
+
+header{
+    width: 100%;
+    height: 10vh;
+    box-shadow: 0px 0px 5px;
+    background: white;
+    position: fixed;
+    z-index: 2;
+}
+nav{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+.left{
+    width: 150px;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.left i{
+    font-size: 25px;
+    color: #0077ff;
+    display: none;
+}
+.logo{
+    width: 70%;
+    height: 100%;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.right{
+    width: 100px;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transform: translateX(-20%);
+}
+.pdpAdmin{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.pdpAdmin img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+aside{
+    width: 300px;
+    height: 100vh;
+    overflow: hidden;
+    position: fixed;
+    background: #0077ff;
+    top: 0;
+    z-index: -1;
+    padding-top: 10vh;
+}
+aside ul{
+    width: 100%;
+    height: 50%;
+    transform: translateY(20%);
+}
+li{
+    margin-left: 10%;
+    margin-bottom: 10%;
+    list-style: none;
+}
+aside ul li button{
+    color: white;
+    text-decoration: none;
+    background: none;
+    border: none;
+    padding: 1.2rem;
+}
+section{
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+section.active{
+    width: calc(100% - 300px);
+    height: auto;
+    position: absolute;
+    left: 300px;
+    padding: 2%;
+    text-align: center;
+    margin-top: 10vh;
+    z-index: -1;
+    transform: scale(0.9);
+    animation: zoomInOut 0.5s ease-in-out forwards;
+    /* overflow-x: hidden; */
+}
+  @keyframes zoomInOut {
+    0% {
+      transform: scale(0.9);
+    /* overflow-x: hidden;v */
+    opacity: 0;
+    }
+    50% {
+      transform: scale(1.1);
+    /* overflow-x: hidden; */
+    opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+    /* overflow-x: hidden; */
+    opacity: 1;
+    }
+  }
+.userSec table{
+    width: 100%;
+    height: auto;
+}
+.userSec table th{
+    color: #0077ff;
+    border: 2px solid;
+    padding: .5rem 1rem;
+    border-radius: 5px;
+}
+.userSec table td button{
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: orangered;
+    border-radius: 5px;
+    padding: .5rem 1rem;
+    color: white;
+    font-weight: 700;
+}
+.shopSec table{
+    width: 100%;
+    height: auto;
+}
+.shopSec table th{
+    color: #0077ff;
+    border: 2px solid;
+    padding: .5rem 1rem;
+    border-radius: 5px;
+}
+.shopSec table th:nth-child(9){
+    background: #0077ff;
+    color: white;
+}
+.shopSec table td button{
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: red;
+    border-radius: 5px;
+    padding: .5rem 1rem;
+    color: white;
+    font-weight: 700;
+}
+
+.dashboardSec.active .graphTop{
+    width: 70%;
+    height: auto;
+    margin: 0 15%;
+}
+.numeral{
+    width: 80%;
+    height: auto;
+    margin: 0 10%;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.numeral div{
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    margin-bottom: 2%;
+    margin-top: 2%;
+    padding: 2%;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.423);
+    position: relative;
+
+}
+.numeral div h3{
+    font-family: Arial, Helvetica, serif;
+    margin-bottom: 5%;
+}.numeral div h1{
+    font-family: Arial, Helvetica, serif;
+    margin-bottom: 5%;
+}.numeral div p{
+    font-family: Arial, Helvetica, serif;
+    margin-bottom: 5%;
+    position: absolute;
+    bottom: 2%;
+}
+.numeral div:nth-child(1) h3{
+    background: rgba(85, 85, 255, 0.517);
+    color: rgb(0, 0, 192);
+}
+.numeral div:nth-child(2) h3{
+    background: rgba(85, 255, 102, 0.517);
+    color: rgb(0, 156, 16);
+}
+.numeral div:nth-child(3) h3{
+    background: rgba(255, 242, 0, 0.517);
+    color: rgb(206, 195, 0);
+}
+.numeral div:nth-child(4) h3{
+    background: rgba(255, 0, 0, 0.517);
+    color: rgb(186, 0, 0);
+}
+.numeral div:nth-child(5) h3{
+    background: rgba(255, 106, 0, 0.517);
+    color: rgb(201, 84, 0);
+}
+.numeral div:nth-child(6) h3{
+    background: rgba(1, 255, 230, 0.517);
+    color: rgb(0, 161, 145);
+}
+
+
+.produceSec table{
+    width: 100%;
+    height: auto;
+}
+.produceSec table th{
+    color: #0077ff;
+    border: 2px solid;
+    padding: .5rem 1rem;
+    border-radius: 5px;
+}
+.produceSec table td button{
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: orangered;
+    border-radius: 5px;
+    padding: .5rem 1rem;
+    color: white;
+    font-weight: 700;
+}
